@@ -1,0 +1,1 @@
+Follow us [@launchweekdev on 𝕏](https://x.com/launchweekdev) and [Bluesky](https://bsky.app/profile/launchweek.dev). [Star this repo](https://git.new/lw). [Subscribe here](https://launchweek.dev) to get the latest updates.
